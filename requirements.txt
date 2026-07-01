@@ -1,0 +1,2 @@
+aiohttp==3.12.13
+Telethon==1.40.0
